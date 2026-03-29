@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SportZone Albania — Fuqia e Sportit</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">SPORT<span class="logo-accent">ZONE</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Kryefaqja</a></li>
+        <li><a href="#sportet" class="nav-link">Sportet</a></li>
+        <li><a href="#lajme" class="nav-link">Lajme</a></li>
+        <li><a href="#rreth" class="nav-link">Rreth Nesh</a></li>
+        <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Meny">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">🏆 PLATFORMA #1 SPORTIVE</div>
+      <h1 class="hero-title reveal">
+        ÇDO LOJË<br>
+        <span class="title-accent">FILLON ME</span><br>
+        NJË ËNDËRR
+      </h1>
+      <p class="hero-sub reveal">Zbulo botën e sportit shqiptar — lajme, analiza dhe frymëzim për çdo atlet.</p>
+      <div class="hero-buttons reveal">
+        <a href="#sportet" class="btn btn-primary">Eksploro Sportet</a>
+        <a href="#lajme" class="btn btn-outline">Lajmet e Fundit</a>
+      </div>
+    </div>
+    <div class="hero-stats reveal">
+      <div class="stat"><span class="stat-num">5+</span><span class="stat-label">Sporte</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">100+</span><span class="stat-label">Lajme</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">6</span><span class="stat-label">Anëtarë</span></div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Shpërulo poshtë</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- SPORTET SECTION -->
+  <section class="section sportet" id="sportet">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">KATEGORITË</span>
+        <h2 class="section-title">Sportet Tona</h2>
+        <p class="section-sub">Nga fusha e futbollit te pishinat olimpike — ne mbulojmë çdo sport</p>
+      </div>
+      <div class="cards-grid">
+        <div class="sport-card reveal" data-sport="futboll">
+          <div class="card-icon-wrap">
+            <span class="card-emoji">⚽</span>
+          </div>
+          <div class="card-accent-bar"></div>
+          <h3 class="card-title">Futboll</h3>
+          <p class="card-desc">Sporti më i dashur i shqiptarëve. Nga Superliga deri te garat ndërkombëtare, futbolli bashkon kombe dhe breza.</p>
+          <div class="card-tag">11 lojtarë · 90 min</div>
+        </div>
+        <div class="sport-card reveal" data-sport="basketboll">
+          <div class="card-icon-wrap">
+            <span class="card-emoji">🏀</span>
+          </div>
+          <div class="card-accent-bar"></div>
+          <h3 class="card-title">Basketboll</h3>
+          <p class="card-desc">Shpejtësia, strategjia dhe aftësia individuale bëjnë basketbollin një nga sportet më emocionuese të botës.</p>
+          <div class="card-tag">5 lojtarë · 4 çereke</div>
+        </div>
+        <div class="sport-card reveal" data-sport="not">
+          <div class="card-icon-wrap">
+            <span class="card-emoji">🏊</span>
+          </div>
+          <div class="card-accent-bar"></div>
+          <h3 class="card-title">Not</h3>
+          <p class="card-desc">Notimi është sport i plotë — angazhon të gjithë muskujt, ndërton rezistencën dhe ofron qetësi mendore.</p>
+          <div class="card-tag">4 stile · Olimpik</div>
+        </div>
+        <div class="sport-card reveal" data-sport="atletike">
+          <div class="card-icon-wrap">
+            <span class="card-emoji">🏃</span>
+          </div>
+          <div class="card-accent-bar"></div>
+          <h3 class="card-title">Atletikë</h3>
+          <p class="card-desc">Vrap, kërcim dhe hedhje — atletika është baza e çdo sporti dhe teston kufijtë e trupit njerëzor.</p>
+          <div class="card-tag">Vrap · Kërcim · Hedhje</div>
+        </div>
+        <div class="sport-card reveal" data-sport="volejboll">
+          <div class="card-icon-wrap">
+            <span class="card-emoji">🏐</span>
+          </div>
+          <div class="card-accent-bar"></div>
+          <h3 class="card-title">Volejboll</h3>
+          <p class="card-desc">Loja ekipore që kërkon koordinim, reflekse të shpejta dhe komunikim të shkëlqyer mes lojtarëve.</p>
+          <div class="card-tag">6 lojtarë · 5 sete</div>
+        </div>
+        <div class="sport-card sport-card-cta reveal">
+          <span class="cta-emoji">🌟</span>
+          <h3 class="cta-text">Dhe shumë më tepër...</h3>
+          <p class="cta-sub">Gjeni frymëzimin tuaj sportiv</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LAJME SECTION -->
+  <section class="section lajme" id="lajme">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">TË FUNDIT</span>
+        <h2 class="section-title">Lajme Sportive</h2>
+        <p class="section-sub">Mbani veten të informuar me ndodhitë më të reja nga bota e sportit</p>
+      </div>
+      <div class="news-grid">
+        <div class="news-card news-featured reveal">
+          <div class="news-badge">🔥 E NXEHTË</div>
+          <div class="news-category">Futboll</div>
+          <h3 class="news-title">Kombëtarja Shqiptare Kualifikohet për Fazën Finale të Euro 2025</h3>
+          <p class="news-text">Pas një ndeshjeje dramatike, shqiponjat kuqezi arrinin rezultatin historik në ndeshjen e fundit kualifikuese. Tifozët festuan nëpër rrugët e Tiranës...</p>
+          <div class="news-footer">
+            <span class="news-date">📅 15 Mars 2025</span>
+            <span class="news-read">Lexo →</span>
+          </div>
+        </div>
+        <div class="news-card reveal">
+          <div class="news-category">Basketboll</div>
+          <h3 class="news-title">Skuadra Shqiptare e Basketbollit Fiton Kampionatin Ballkanik</h3>
+          <p class="news-text">Një fitore e jashtëzakonshme për basketbollin shqiptar. Yjet e rinj të sportit kombëtar shkëlqyen me performanca të jashtëzakonshme gjatë gjithë turneut.</p>
+          <div class="news-footer">
+            <span class="news-date">📅 10 Mars 2025</span>
+            <span class="news-read">Lexo →</span>
+          </div>
+        </div>
+        <div class="news-card reveal">
+          <div class="news-category">Atletikë</div>
+          <h3 class="news-title">Rekord i Ri Kombëtar në 100m Sprint Vendoset në Tiranë</h3>
+          <p class="news-text">Atleti i ri shqiptar theu rekordin kombëtar të sprintit gjatë Kampionatit Kombëtar të Atletikës, duke shënuar 10.32 sekonda.</p>
+          <div class="news-footer">
+            <span class="news-date">📅 5 Mars 2025</span>
+            <span class="news-read">Lexo →</span>
+          </div>
+        </div>
+        <div class="news-card reveal">
+          <div class="news-category">Not</div>
+          <h3 class="news-title">Pishina Olimpike e Tiranës Rihapet Pas Renovimit</h3>
+          <p class="news-text">Me investime të reja dhe standarde olimpike, pishina e re e Tiranës do të strehojë garat ndërkombëtare dhe do të rrisë numrin e notarëve të rinj.</p>
+          <div class="news-footer">
+            <span class="news-date">📅 1 Mars 2025</span>
+            <span class="news-read">Lexo →</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RRETH NESH SECTION -->
+  <section class="section rreth" id="rreth">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">EKIPI YNË</span>
+        <h2 class="section-title">Rreth Nesh</h2>
+        <p class="section-sub">Nxënës të klasës 10, të pasionuar pas sportit dhe teknologjisë</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card reveal">
+          <div class="team-avatar" style="--av-color: #0057ff;">NF</div>
+          <h3 class="team-name">Noel Fetahu</h3>
+          <span class="team-role">💻 Programues Kryesor</span>
+          <p class="team-bio">Zhvilloi strukturën HTML/CSS të website-it dhe u kujdes për dizajnin responsive.</p>
+        </div>
+        <div class="team-card reveal">
+          <div class="team-avatar" style="--av-color: #00b341;">AC</div>
+          <h3 class="team-name">Aila Cela</h3>
+          <span class="team-role">🎨 Dizajnere UI/UX</span>
+          <p class="team-bio">Krijoi paletën e ngjyrave, tipografinë dhe pamjen vizuale të faqes.</p>
+        </div>
+        <div class="team-card reveal">
+          <div class="team-avatar" style="--av-color: #ff6b00;">TG</div>
+          <h3 class="team-name">Tea Galushi</h3>
+          <span class="team-role">✍️ Redaktore Përmbajtjeje</span>
+          <p class="team-bio">Shkroi dhe redaktoi të gjitha tekstet dhe lajmet sportive të faqes.</p>
+        </div>
+        <div class="team-card reveal">
+          <div class="team-avatar" style="--av-color: #9c27b0;">EH</div>
+          <h3 class="team-name">Ema Hazizaj</h3>
+          <span class="team-role">🔍 Hulumtuese</span>
+          <p class="team-bio">Mblodhi informacionin mbi sportet dhe koordinoi strukturën e projektit.</p>
+        </div>
+        <div class="team-card reveal">
+          <div class="team-avatar" style="--av-color: #e91e63;">KT</div>
+          <h3 class="team-name">Kleana Troci</h3>
+          <span class="team-role">📢 Menaxhere Projekti</span>
+          <p class="team-bio">Koordinoi punën e ekipit, afatet dhe prezantimin final të projektit.</p>
+        </div>
+        <div class="team-card reveal">
+          <div class="team-avatar" style="--av-color: #00bcd4;">EP</div>
+          <h3 class="team-name">Ergi Prifti</h3>
+          <span class="team-role">⚙️ Zhvillues JS</span>
+          <p class="team-bio">Implementoi funksionalitetin JavaScript, animacionet dhe ndërveprimet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAKT SECTION -->
+  <section class="section kontakt" id="kontakt">
+    <div class="container">
+      <div class="kontakt-wrapper">
+        <div class="kontakt-info reveal">
+          <span class="section-tag">NA KONTAKTONI</span>
+          <h2 class="section-title">Keni Pyetje?</h2>
+          <p class="section-sub">Jemi gjithmonë të gatshëm t'ju ndihmojmë. Dërgoni mesazhin tuaj dhe do t'ju kthehemi sa më shpejt.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-icon">📧</span>
+              <span>sportzone.albania@gmail.com</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <span>Tiranë, Shqipëri</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">🎓</span>
+              <span>Projekt Shkollor TIK 2025</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <label for="name">Emri Juaj</label>
+            <input type="text" id="name" name="name" placeholder="p.sh. Artan Hoxha" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Adresa Email</label>
+            <input type="email" id="email" name="email" placeholder="emaili@juaj.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Mesazhi Juaj</label>
+            <textarea id="message" name="message" rows="5" placeholder="Shkruani mesazhin tuaj këtu..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span class="btn-text">Dërgo Mesazhin ⚡</span>
+          </button>
+          <div class="form-success" id="formSuccess">
+            ✅ Mesazhi u dërgua me sukses! Faleminderit!
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="logo-icon">⚡</span>
+          <span class="logo-text">SPORT<span class="logo-accent">ZONE</span></span>
+          <p class="footer-tagline">Fuqia e Sportit, Frymëzimi i Çdo Atleti</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Navigim</h4>
+          <ul>
+            <li><a href="#home">Kryefaqja</a></li>
+            <li><a href="#sportet">Sportet</a></li>
+            <li><a href="#lajme">Lajme</a></li>
+            <li><a href="#rreth">Rreth Nesh</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Ekipi</h4>
+          <ul>
+            <li>Noel Fetahu</li>
+            <li>Aila Cela</li>
+            <li>Tea Galushi</li>
+            <li>Ema Hazizaj</li>
+            <li>Kleana Troci</li>
+            <li>Ergi Prifti</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 SportZone Albania — Projekt Shkollor TIK | Klasa 10</p>
+        <p>Të gjitha të drejtat e rezervuara · Bërë me ❤️ në Shqipëri</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
